@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "c4e760e6d60956518966cbcee21b7c50",
+    "content-hash": "21cc6440010857afecb65739e3346076",
     "packages": [
         {
             "name": "anourvalar/eloquent-serialize",
@@ -7340,16 +7340,16 @@
         },
         {
             "name": "liberusoftware/module-billing-orders",
-            "version": "0.1.0",
+            "version": "0.2.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/liberusoftware/module-module-billing-orders.git",
-                "reference": "a069f4232cd65b264fd8f313f47af2f6a659131e"
+                "reference": "506a92083ec3ed25a9b809cbbcee1d11177e6e5c"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/liberusoftware/module-module-billing-orders/zipball/a069f4232cd65b264fd8f313f47af2f6a659131e",
-                "reference": "a069f4232cd65b264fd8f313f47af2f6a659131e",
+                "url": "https://api.github.com/repos/liberusoftware/module-module-billing-orders/zipball/506a92083ec3ed25a9b809cbbcee1d11177e6e5c",
+                "reference": "506a92083ec3ed25a9b809cbbcee1d11177e6e5c",
                 "shasum": ""
             },
             "require": {
@@ -7376,9 +7376,9 @@
             "description": "Provider-neutral quotes, carts, checkout, fraud review, agreements, and orders for Liberu Billing.",
             "support": {
                 "issues": "https://github.com/liberusoftware/module-module-billing-orders/issues",
-                "source": "https://github.com/liberusoftware/module-module-billing-orders/tree/v0.1.0"
+                "source": "https://github.com/liberusoftware/module-module-billing-orders/tree/v0.2.1"
             },
-            "time": "2026-11-02T14:14:12+00:00"
+            "time": "2026-11-26T20:49:45+00:00"
         },
         {
             "name": "liberusoftware/module-billing-payments",
