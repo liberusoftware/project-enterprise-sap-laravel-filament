@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "c4e760e6d60956518966cbcee21b7c50",
+    "content-hash": "82caad81f32fe9e5bf6bea3987ad04aa",
     "packages": [
         {
             "name": "anourvalar/eloquent-serialize",
@@ -7296,16 +7296,16 @@
         },
         {
             "name": "liberusoftware/module-billing-invoicing",
-            "version": "0.1.0",
+            "version": "0.2.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/liberusoftware/module-module-billing-invoicing.git",
-                "reference": "7a5cb1fff8f11cd35a293c7f063c2d58f5d3b5fb"
+                "reference": "c6890de3700d4d8391c43e0785c8d89e83be5b7c"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/liberusoftware/module-module-billing-invoicing/zipball/7a5cb1fff8f11cd35a293c7f063c2d58f5d3b5fb",
-                "reference": "7a5cb1fff8f11cd35a293c7f063c2d58f5d3b5fb",
+                "url": "https://api.github.com/repos/liberusoftware/module-module-billing-invoicing/zipball/c6890de3700d4d8391c43e0785c8d89e83be5b7c",
+                "reference": "c6890de3700d4d8391c43e0785c8d89e83be5b7c",
                 "shasum": ""
             },
             "require": {
@@ -7334,9 +7334,9 @@
             "description": "Provider-neutral invoicing schedules, lines, tax, credits, adjustments, PDFs, delivery, and finalization.",
             "support": {
                 "issues": "https://github.com/liberusoftware/module-module-billing-invoicing/issues",
-                "source": "https://github.com/liberusoftware/module-module-billing-invoicing/tree/v0.1.0"
+                "source": "https://github.com/liberusoftware/module-module-billing-invoicing/tree/v0.2.1"
             },
-            "time": "2026-11-02T14:12:45+00:00"
+            "time": "2026-11-26T20:49:31+00:00"
         },
         {
             "name": "liberusoftware/module-billing-orders",

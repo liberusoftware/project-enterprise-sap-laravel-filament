@@ -56,7 +56,7 @@
         "liberusoftware/module-accounting-general-ledger": "^1.0",
         "liberusoftware/module-accounting-periods": "^1.0",
         "liberusoftware/module-billing-billing-core": "^0.1.3",
-        "liberusoftware/module-billing-invoicing": "^0.1",
+        "liberusoftware/module-billing-invoicing": "^0.2",
         "liberusoftware/module-billing-orders": "^0.1",
         "liberusoftware/module-billing-payments": "^0.1",
         "liberusoftware/module-billing-subscriptions": "^0.1",
