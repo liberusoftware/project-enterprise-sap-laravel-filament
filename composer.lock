@@ -7382,16 +7382,16 @@
         },
         {
             "name": "liberusoftware/module-billing-payments",
-            "version": "0.1.0",
+            "version": "0.1.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/liberusoftware/module-billing-payments.git",
-                "reference": "2fc2bcdde83a8c5fc25120c7966310c7385988e7"
+                "reference": "eafdadbd3feafbe4a9d865170b5bb5212c613ec9"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/liberusoftware/module-billing-payments/zipball/2fc2bcdde83a8c5fc25120c7966310c7385988e7",
-                "reference": "2fc2bcdde83a8c5fc25120c7966310c7385988e7",
+                "url": "https://api.github.com/repos/liberusoftware/module-billing-payments/zipball/eafdadbd3feafbe4a9d865170b5bb5212c613ec9",
+                "reference": "eafdadbd3feafbe4a9d865170b5bb5212c613ec9",
                 "shasum": ""
             },
             "require": {
@@ -7399,6 +7399,8 @@
                 "illuminate/events": "^13.38.0",
                 "illuminate/support": "^13.38.0",
                 "liberusoftware/module-manager": "^1.0",
+                "liberusoftware/payment-contracts": "^1.0",
+                "liberusoftware/payment-core": "^1.0",
                 "php": "^8.5"
             },
             "type": "liberu-module",
@@ -7419,9 +7421,9 @@
             "description": "Provider-neutral payment methods, capture, allocation, refunds, disputes, and reconciliation.",
             "support": {
                 "issues": "https://github.com/liberusoftware/module-billing-payments/issues",
-                "source": "https://github.com/liberusoftware/module-billing-payments/tree/v0.1.0"
+                "source": "https://github.com/liberusoftware/module-billing-payments/tree/v0.1.1"
             },
-            "time": "2026-11-02T16:38:36+00:00"
+            "time": "2026-11-22T21:31:23+00:00"
         },
         {
             "name": "liberusoftware/module-billing-subscriptions",
@@ -7744,6 +7746,100 @@
                 "source": "https://github.com/liberusoftware/module-organizations-teams-filament/tree/v1.8.0"
             },
             "time": "2026-11-27T07:19:59+00:00"
+        },
+        {
+            "name": "liberusoftware/payment-contracts",
+            "version": "v1.1.2",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/liberusoftware/module-payment-contracts.git",
+                "reference": "c7678ef7e26fae38a936a9f2fb9105f88c4ef271"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/liberusoftware/module-payment-contracts/zipball/c7678ef7e26fae38a936a9f2fb9105f88c4ef271",
+                "reference": "c7678ef7e26fae38a936a9f2fb9105f88c4ef271",
+                "shasum": ""
+            },
+            "require": {
+                "illuminate/contracts": "^13.0",
+                "illuminate/support": "^13.0",
+                "php": "^8.5"
+            },
+            "type": "liberu-module",
+            "extra": {
+                "liberu": {
+                    "name": "payment-contracts"
+                },
+                "laravel": {
+                    "providers": [
+                        "Liberu\\Payment\\Contracts\\PaymentContractsServiceProvider"
+                    ]
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "Liberu\\Payment\\Contracts\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "description": "Provider-neutral merchant payment gateway contracts, DTOs, and lifecycle state machine for Liberu.",
+            "support": {
+                "issues": "https://github.com/liberusoftware/module-payment-contracts/issues",
+                "source": "https://github.com/liberusoftware/module-payment-contracts/tree/v1.1.2"
+            },
+            "time": "2026-11-24T21:14:45+00:00"
+        },
+        {
+            "name": "liberusoftware/payment-core",
+            "version": "v1.1.3",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/liberusoftware/module-payment-core.git",
+                "reference": "b36ecabfd1c81ef44f38f50ab16902d88ebf68ef"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/liberusoftware/module-payment-core/zipball/b36ecabfd1c81ef44f38f50ab16902d88ebf68ef",
+                "reference": "b36ecabfd1c81ef44f38f50ab16902d88ebf68ef",
+                "shasum": ""
+            },
+            "require": {
+                "illuminate/database": "^13.0",
+                "illuminate/events": "^13.0",
+                "illuminate/support": "^13.0",
+                "liberusoftware/payment-contracts": "^1.1",
+                "php": "^8.5"
+            },
+            "type": "liberu-module",
+            "extra": {
+                "liberu": {
+                    "name": "payment-core"
+                },
+                "laravel": {
+                    "providers": [
+                        "Liberu\\Payment\\Core\\PaymentCoreServiceProvider"
+                    ]
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "Liberu\\Payment\\Core\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "description": "Provider-neutral merchant payment orchestration, gateway registry, idempotency, webhook inbox, and reconciliation core.",
+            "support": {
+                "issues": "https://github.com/liberusoftware/module-payment-core/issues",
+                "source": "https://github.com/liberusoftware/module-payment-core/tree/v1.1.3"
+            },
+            "time": "2026-11-24T21:39:13+00:00"
         },
         {
             "name": "liberusoftware/profiles",
