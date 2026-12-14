@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "c4e760e6d60956518966cbcee21b7c50",
+    "content-hash": "7ff6970d0aab18845788783134fbe00e",
     "packages": [
         {
             "name": "anourvalar/eloquent-serialize",
@@ -6554,15 +6554,15 @@
         },
         {
             "name": "liberusoftware/identity-socialstream",
-            "version": "1.10.1",
+            "version": "1.11.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/liberusoftware/module-identity-socialstream.git",
-                "reference": "643a88f5d6bb0928b796f7dabb0e078b1ed32c92"
+                "reference": "196631721980b20ee296b997ab8dfaed790858ae"
             },
             "require": {
                 "bursteri/socialstream": "^7.0.0",
-                "laravel/socialite": "^5.31.0",
+                "laravel/socialite": "^5.30",
                 "liberusoftware/identity-core": "^1.0",
                 "liberusoftware/module-manager": "^1.0",
                 "liberusoftware/organizations-teams": "^1.0",
@@ -6598,7 +6598,7 @@
                 "MIT"
             ],
             "description": "Socialstream/Socialite identity-linking provider adapter.",
-            "time": "2026-11-27T07:16:33+00:00"
+            "time": "2026-12-14T11:48:54+00:00"
         },
         {
             "name": "liberusoftware/import-export",
