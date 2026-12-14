@@ -151,6 +151,8 @@
                 "liberusoftware/module-accounting-general-ledger",
                 "liberusoftware/module-accounting-periods",
                 "liberusoftware/module-accounting-sales-invoicing",
+                "liberusoftware/payment-contracts",
+                "liberusoftware/payment-core",
                 "liberusoftware/tenancy",
                 "liberusoftware/users-roles"
             ]
