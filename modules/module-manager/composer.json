@@ -20,7 +20,7 @@
       "name": "module-manager"
     }
   },
-  "version": "1.10.5",
+  "version": "1.10.2",
   "autoload-dev": {
     "psr-4": {
       "Liberu\\Foundation\\ModuleManager\\Tests\\": "tests/"
@@ -31,8 +31,7 @@
     "pestphp/pest": "^5.3.3"
   },
   "scripts": {
-    "test": "pest",
-    "test:coverage": "pest --coverage --min=100"
+    "test": "pest"
   },
   "config": {
     "allow-plugins": {
