@@ -225,19 +225,19 @@
   },
   "liberusoftware/module-billing-invoicing": {
     "path": "modules/module-billing-invoicing",
-    "reference": "7a5cb1fff8f11cd35a293c7f063c2d58f5d3b5fb",
+    "reference": "e7a1236acad58242afff1f9b25cb76a4198b0223",
     "repository": "https://github.com/liberusoftware/module-module-billing-invoicing",
-    "source_signature": "a476d3500742385d4c93f1c969bbdf5b15545629a32858d83bc4f870f450ced4",
-    "source_tree": "d5dba7faebf9a49c28a3c6dfc407898357d85ed4",
-    "version": "0.1.0"
+    "source_signature": "2bb606008376a228b4b72329c88b1bf40302d6c93064eb2e0885b32ce5bf597f",
+    "source_tree": "99452f39d601e931e7586a16012eca4f273b3dcd",
+    "version": "0.2.2"
   },
   "liberusoftware/module-billing-orders": {
     "path": "modules/module-billing-orders",
-    "reference": "a069f4232cd65b264fd8f313f47af2f6a659131e",
+    "reference": "c4331d879138f932bc553a9afb8895a121de7532",
     "repository": "https://github.com/liberusoftware/module-module-billing-orders",
-    "source_signature": "ed495cf234515dcbc8e37ba803821bf9821fb782211ea61d8cceb499abf79f69",
-    "source_tree": "643abb54933f57b3fd2dbbf31619452b560bca4a",
-    "version": "0.1.0"
+    "source_signature": "c723ce380398224951c9486ec7c624e0c05356b03dd58c1ebd3db94e1b87520e",
+    "source_tree": "2677588a98cccc0c37da7eb605216cee81e39684",
+    "version": "0.2.2"
   },
   "liberusoftware/module-billing-payments": {
     "path": "modules/module-billing-payments",
@@ -353,11 +353,11 @@
   },
   "liberusoftware/search": {
     "path": "modules/search",
-    "reference": "f9c408c21d06f8b8fdc373eb1740f72a859a5c4e",
+    "reference": "74f59b1b1b8c60fc8afdd8e45978945e1666339d",
     "repository": "https://github.com/liberusoftware/module-search",
-    "source_signature": "d20349cdfe87e2921d981a0355149bb2442ac93093f86f2fa38a0f0954a20e8c",
-    "source_tree": "d76b3eebc0b5b37740aa206eb63d4a55f8988fcb",
-    "version": "1.9.1"
+    "source_signature": "1a6ed071ed87db5838041de0d0b0294068548f39bd661a1bcf4a18a7b1b2a8fc",
+    "source_tree": "4956adf2d4dfd75949c966f82bd325c626ac4651",
+    "version": "1.9.4"
   },
   "liberusoftware/search-api": {
     "path": "modules/search-api",
@@ -473,10 +473,10 @@
   },
   "liberusoftware/webhooks": {
     "path": "modules/webhooks",
-    "reference": "2a2668992a2eb41f4b5f0efdc65078e4c768bea1",
+    "reference": "a0d93ab3db0b60ff1a3f041526d3b7c01307407d",
     "repository": "https://github.com/liberusoftware/module-webhooks",
-    "source_signature": "50b88f92b3a65f14b4d6ba93b37249e297627e9160c528a031d8c1f404065cec",
-    "source_tree": "bb57aab4fb7f8786aa85da20f895235537195aa4",
-    "version": "1.6.0"
+    "source_signature": "327b0cf91f05f5b9c3f0d37dd8077c323f4935c0971cc16f1418a1e2560fbebc",
+    "source_tree": "f57f600956f34d87eef5fa941d81d2772b9f3b4a",
+    "version": "1.6.1"
   }
 }
